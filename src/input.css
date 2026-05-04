@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-Regular.woff2) format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-Medium.woff2) format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-SemiBold.woff2) format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Poppins";
+  src: url(/fonts/Poppins-Bold.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --font-poppins: "Poppins";
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth scroll-p-16;
+  }
+  body {
+    @apply overflow-x-hidden font-poppins text-black/80 text-base bg-white;
+  }
+  .container {
+    @apply max-w-7xl w-full mx-auto px-4;
+  }
+  h1 {
+    @apply text-[clamp(2rem,6vw,3rem)] font-bold;
+  }
+  h2 {
+    @apply text-[clamp(1.5rem,5vw,2.5rem)] font-bold;
+  }
+  h3 {
+    @apply text-[clamp(1.25,4vw,2rem)] font-bold;
+  }
+  h4 {
+    @apply text-[clamp(1rem,3vw,1.75rem)] font-bold;
+  }
+  h5 {
+    @apply text-xl font-semibold;
+  }
+  h6 {
+    @apply text-lg font-semibold;
+  }
+}
+
+@layer components {
+  header {
+    @apply bg-white;
+  }
+  .headerNav ul {
+    @apply flex flex-col gap-5 w-full fixed right-0 top-26 text-left items-start 
+    /* for responsiveness */
+h-0 opacity-0 duration-300
+    /*tablet*/
+    md:shadow-none md:opacity-100 md:items-center md:relative md:w-auto md:flex-row 
+    md:top-auto md:right-auto md:h-auto
+    /* desktop */
+    lg:static;
+  }
+  .headerNav ul li:hover {
+    @apply text-blue-500;
+  }
+  .headerNav ul.open {
+    @apply opacity-100 h-fit bg-white shadow-md max-w-7xl top-22
+    px-4 pb-3 duration-300;
+  }
+  .toggleMenu {
+    @apply flex flex-col gap-1
+    /* tablet */
+    md:hidden;
+  }
+  .toggleMenu span {
+    @apply bg-black/80 inline-block w-5 h-0.5 rounded-xl;
+  }
+  /* for responsiveness */
+  .toggleMenu.open span:first-child {
+    @apply rotate-45 translate-y-2;
+  }
+  .toggleMenu.open span:nth-child(2) {
+    @apply opacity-0 duration-300;
+  }
+  .toggleMenu.open span:last-child {
+    @apply -rotate-45 -translate-y-1 duration-300;
+  }
+
+  .transparent {
+    @apply hidden;
+  }
+
+  /* for responsiveness */
+  .transparent.open {
+    @apply block fixed top-76 left-0 h-screen w-full backdrop-blur-sm duration-700 overflow-y-hidden;
+  }
+
+  .title {
+    @apply mt-2 mb-4 leading-10 md:mb-6;
+  }
+
+  .btn {
+    @apply inline-block px-6 py-3 rounded-lg font-medium capitalize w-full text-center xl:w-auto;
+  }
+  .btn--blue {
+    @apply bg-blue-600 text-white hover:bg-blue-800;
+  }
+  .btn--gray {
+    @apply border border-gray-300 bg-gray-100 hover:bg-gray-200;
+  }
+  .card,
+  .eventsCard {
+    @apply bg-white p-8 rounded-xl shadow-md hover:shadow-lg;
+  }
+  .card img {
+    @apply size-16 mb-6;
+  }
+  .card h3,
+  .eventsCard h5 {
+    @apply font-semibold mb-3 text-blue-700;
+  }
+  .card a {
+    @apply mt-5 inline-block text-blue-600 font-medium hover:text-blue-700;
+  }
+  .testimonialItem {
+    @apply bg-white py-10 px-12 rounded-xl shadow-md text-center mb-4;
+  }
+  .testimonialItem img {
+    @apply size-20 object-cover rounded-full mx-auto mb-4;
+  }
+  .testimonialItem p {
+    @apply italic mb-4;
+  }
+  .tns-outer {
+    @apply overflow-hidden max-w-6xl;
+  }
+  .tns-outer > button {
+    @apply hidden;
+  }
+  .tns-nav {
+    @apply flex justify-center gap-2 mt-7;
+  }
+  .tns-nav button {
+    @apply bg-black/40 rounded-full size-3;
+  }
+  .tns-nav button.tns-nav-active {
+    @apply bg-blue-500;
+  }
+  .eventsTab {
+    @apply font-bold cursor-pointer duration-200;
+  }
+  .eventsTab.active {
+    @apply text-black/90 duration-200;
+  }
+  .events ul li:nth-child(2) h6 {
+    @apply before:relative before:inline-block before:w-0.5 before:h-5 before:bg-white before:content-[""] before:-left-3 before:top-1 px-2;
+  }
+  .events ul li:nth-child(2) h6 {
+    @apply after:relative after:inline-block after:w-0.5 after:h-5 after:bg-white after:content-[""] after:-right-3 after:top-1;
+  }
+  .eventsItem {
+    @apply hidden duration-200;
+  }
+  .eventsItem.active {
+    @apply block duration-200;
+  }
+  .eventsItemWrap {
+    @apply flex flex-col gap-5;
+  }
+
+  form input,
+  form textarea {
+    @apply w-full px-4 py-3 border border-black/30 bg-white rounded-lg mt-3 mb-6
+    focus:ring-2 focus:ring-blue-500 focus:outline-none;
+  }
+}

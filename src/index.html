@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="This is Single Page" />
+    <title>My App</title>
+    <link rel="icon" href="../favicon.ico" />
+    <link rel="stylesheet" href="./output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/tiny-slider.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER  -->
+    <header class="py-7 shadow-md fixed w-full z-50">
+      <div class="container">
+        <!-- wrapper -->
+        <div class="flex justify-between items-center">
+          <!-- logo -->
+          <div class="flex item-center gap-2">
+            <img
+              class="size-8"
+              src="../images/apple-touch-icon.webp"
+              alt="This blue circle is represented as the website's logo"
+            />
+            <span class="text-xl font-black">My App</span>
+          </div>
+          <!-- nav -->
+          <nav class="headerNav">
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li>
+                <a>
+                  <button>🌙</button>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <!-- toggle menu -->
+          <div class="toggleMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="transparent"></div>
+        </div>
+      </div>
+    </header>
+    <!-- banner -->
+    <section class="pt-36 pb-12 md:pt-44 md:pb-20">
+      <div class="container">
+        <!-- wrapper -->
+        <div class="grid grid-cols-1 gap-12 items-center lg:grid-cols-2">
+          <!-- img -->
+          <div class="">
+            <img
+              class="rouded-xl shadow-md object-cover"
+              src="../images/banner-home.webp"
+              alt="This is 2 people workinhg together"
+            />
+          </div>
+          <!-- text -->
+          <div>
+            <span class="uppercase text-blue-600 font-bold"
+              >about our program
+            </span>
+            <h2 class="title">We Deliver Innovative Solutions</h2>
+            <p class="mb-6">
+              Founded in 2025, we help businesses transform their ideas into
+              reality through cutting- edge technology and expert consulting
+              services. Our team of 50+ professionals delivers measurable
+              results.
+            </p>
+            <!-- button -->
+            <ul class="flex flex-col gap-4 md:flex-row">
+              <li><a href="#" class="btn btn--blue">Learn More</a></li>
+              <li><a href="#" class="btn btn--gray">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- services -->
+    <section id="services" class="py-12 md:py-20">
+      <div class="container">
+        <!-- title -->
+        <div class="text-center mb-12">
+          <h2 class="title">Our Web Services</h2>
+          <p>Professional solutions tailored to boost your online presence</p>
+        </div>
+        <!-- wrapper -->
+        <div class="grid grid-cols-1 gap-8 md:grid-cols-2 xl:grid-cols-3">
+          <!-- card 1 -->
+          <div id="web-development" class="card">
+            <img
+              src="../images/card-icon-web-development.webp"
+              alt="Web Development Image"
+            />
+            <h3>Web Development</h3>
+            <p>
+              Custom websites built with modern frameworks like Next.js and
+              React for optimal performance.
+            </p>
+            <a href="#">View Packages &rarr;</a>
+          </div>
+          <!-- card 2 -->
+          <div id="ui-ux-design" class="card">
+            <img
+              src="../images/card-icon-ui-ux-design.webp"
+              alt="UI UX Design Image"
+            />
+            <h3>UI/UX Design</h3>
+            <p>
+              Beautiful interfaces designed to convert visitors with strategic
+              user experience flows.
+            </p>
+            <a href="#">See Portfolio &rarr;</a>
+          </div>
+          <!-- card 3 -->
+          <div id="seo-optimization" class="card">
+            <img
+              src="../images/card-icon-seo-optimization.webp"
+              alt="SEO Optimization Image"
+            />
+            <h3>SEO Optimization</h3>
+            <p>
+              Increase your visibility on search engines with our data-driven
+              SEO strategies.
+            </p>
+            <a href="#">Get Audit &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section id="about" class="py-12 md:py-20">
+      <div class="container">
+        <!-- wrapper -->
+        <div class="grid grid-cols-1 gap-12 items-center lg:grid-cols-2">
+          <!-- img -->
+          <div>
+            <img
+              class="rounded-xl shadow-md object-cover"
+              src="../images/about-home.webp"
+              alt="This is 2 people working together"
+            />
+          </div>
+          <!-- text -->
+          <div>
+            <h2 class="title">About Our Company</h2>
+            <p class="mb-6">
+              Founded in 2025, we help businesses transform their ideas into
+              reality through cutting- edge technology and expert consulting
+              services. Our team of 50+ professionals delivers measurable
+              results.
+            </p>
+            <!-- item 1 -->
+            <ul class="flex mb-4">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check-icon lucide-check"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </li>
+              <p class="ml-3">10+ years combined industry experience</p>
+            </ul>
+            <!-- item 2 -->
+            <ul class="flex mb-4">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check-icon lucide-check"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </li>
+              <p class="ml-3">50+ successful projects delivered</p>
+            </ul>
+            <!-- item 3 -->
+            <ul class="flex mb-4">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check-icon lucide-check"
+                >
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </li>
+              <p class="ml-3">Client-focused approach with 24/7 support</p>
+            </ul>
+            <a href="#" class="btn btn--blue">Learn more About Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- testimonials -->
+    <section class="py-12 md:py-20">
+      <div class="container">
+        <h2 class="title text-center">Client Testimonial</h2>
+        <!-- slider -->
+        <div class="max-w-3xl mx-auto">
+          <div class="testimonialSlider">
+            <!-- item 1 -->
+            <div class="testimonialItem">
+              <img
+                src="../images/testimonials-1.webp"
+                alt="Sarah Johnson Image"
+              />
+              <p>
+                "The team delivered our project ahead of schedule with
+                exceptional quality. Our online sales increased by 120% within
+                three months!"
+              </p>
+              <h6>Sarah Johnson</h6>
+              <small>Marketing Director, TechCorp</small>
+            </div>
+            <!-- item 2 -->
+            <div class="testimonialItem">
+              <img
+                src="../images/testimonials-2.webp"
+                alt="Michael Chen Image"
+              />
+              <p>
+                "From design to deployment, their attention to detail was
+                impressive. They became true partners in our digital
+                transformation journey."
+              </p>
+              <h6>Michael Chen</h6>
+              <small>CEO, StartupHub </small>
+            </div>
+            <!-- item 3 -->
+            <div class="testimonialItem">
+              <img
+                src="../images/testimonials-3.webp"
+                alt="Michael Chen Image"
+              />
+              <p>
+                "Their SEO strategy tripled our organic traffic in 6 months.
+                We've seen a dramatic improvement in lead quality and conversion
+                rates."
+              </p>
+              <h6>Emma Rodriguez</h6>
+              <small>CMO, GrowthSolutions </small>
+            </div>
+          </div>
+          <!-- controls -->
+          <div id="controls" class="relative">
+            <a class="prev">
+              <div
+                class="absolute bottom-45 md:bottom-29.25 -left-5 transform -translate-y-1/2 z-30"
+              >
+                <button
+                  class="shadow-md size-10 rounded-full flex items-center justify-center text-2xl text-black/90 hover:text-black/80 bg-white"
+                >
+                  &lt;
+                </button>
+              </div>
+            </a>
+            <a class="next">
+              <div
+                class="absolute bottom-56 md:bottom-40 -right-5 transform translate-y-1/2 z-30"
+              >
+                <button
+                  class="shadow-md size-10 rounded-full flex items-center justify-center text-2xl text-black/90 hover:text-black/80 bg-white"
+                >
+                  &gt;
+                </button>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- events -->
+    <section class="events py-12 md:py-20">
+      <div class="container">
+        <h2 class="title text-center">Events</h2>
+        <!-- wrapper -->
+        <div class="max-w-200 mx-auto">
+          <!-- links -->
+          <ul
+            class="flex gap-5 justify-center bg-blue-500 text-white p-5 rounded-3xl mb-10"
+          >
+            <li><h6 class="eventsTab active" id="tabs-1">Upcoming</h6></li>
+            <li><h6 class="eventsTab" id="tabs-2">Past</h6></li>
+            <li><h6 class="eventsTab" id="tabs-3">Featured</h6></li>
+          </ul>
+          <!-- content -->
+          <div>
+            <!-- item 1 -->
+            <div class="eventsItem active" id="tabs-1-detail">
+              <div class="eventsItemWrap">
+                <!-- card 1 -->
+                <div class="eventsCard">
+                  <h5>Digital Transformation Webinar – March 15, 2026</h5>
+                  <p>
+                    Learn the latest strategies in digital transformation for
+                    businesses of all sizes
+                  </p>
+                </div>
+                <!-- card 2 -->
+                <div class="eventsCard">
+                  <h5>UI/UX Workshop – April 10, 2026</h5>
+                  <p>
+                    Hands-on session for creating user-friendly web interfaces.
+                  </p>
+                </div>
+                <!-- card 3 -->
+                <div class="eventsCard">
+                  <h5>SEO Strategy Bootcamp – May 5, 2026</h5>
+                  <p>
+                    Master the latest SEO techniques to boost online visibility.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- item 2 -->
+            <div class="eventsItem" id="tabs-2-detail">
+              <div class="eventsItemWrap">
+                <!-- card 1 -->
+                <div class="eventsCard">
+                  <h5>StartupHub Launch Event – Jan 2026</h5>
+                  <p>
+                    Showcased our latest project success stories with live
+                    demos.
+                  </p>
+                </div>
+                <!-- card 2 -->
+                <div class="eventsCard">
+                  <h5>TechCorp Annual Meetup – Feb 2026</h5>
+                  <p>
+                    Shared insights on web development and marketing strategies.
+                  </p>
+                </div>
+                <!-- card 3 -->
+                <div class="eventsCard">
+                  <h5>SEO Optimization Seminar – Dec 2025</h5>
+                  <p>
+                    Educational session on improving search engine performance.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- item 3 -->
+            <div class="eventsItem" id="tabs-3-detail">
+              <div class="eventsItemWrap">
+                <!-- card 1 -->
+                <div class="eventsCard">
+                  <h5>AI-Powered Analytics Webinar – March 2026</h5>
+                  <p>
+                    Exclusive session on integrating AI into business analytics.
+                  </p>
+                </div>
+                <!-- card 2 -->
+                <div class="eventsCard">
+                  <h5>Client Success Spotlight – Jan 2026</h5>
+                  <p>
+                    Celebrating our clients’ digital achievements with
+                    interactive demos.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contacts -->
+    <section id="contact" class="py-12 text-black md:py-20">
+      <div class="container">
+        <h2 class="title text-center">Get in Touch</h2>
+        <!-- wrapper -->
+        <div class="flex flex-col gap-10 mt-12 md:flex-row">
+          <!-- details -->
+          <div class="bg-gray-50 rounded-xl p-8 h-fit md:w-1/2">
+            <h5>Our Office</h5>
+            <!-- address -->
+            <ul class="flex gap-3 mt-6 mb-4">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-map-pin-icon lucide-map-pin"
+                >
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                  />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </li>
+              <li>
+                <h6 class="font-medium">Address</h6>
+                <p>123 Business Avenue</p>
+                <p>San Francisco, CA 94107</p>
+              </li>
+            </ul>
+            <!-- phone -->
+            <ul class="flex gap-3 mb-4">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-phone-icon lucide-phone"
+                >
+                  <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"
+                  />
+                </svg>
+              </li>
+              <li>
+                <h6 class="font-medium">Phone</h6>
+                <p>+1 555 123-4567</p>
+              </li>
+            </ul>
+            <!-- email -->
+            <ul class="flex gap-3 mb-8">
+              <li>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2563eb"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-mail-icon lucide-mail"
+                >
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                </svg>
+              </li>
+              <li>
+                <h6 class="font-medium">Email</h6>
+                <p>hello@myapp.com</p>
+              </li>
+            </ul>
+
+            <h6 class="font-medium">Business Hours</h6>
+            <ul class="flex justify-between items-center">
+              <li><p>Monday - Friday</p></li>
+              <li><p>9:00 AM - 5:00 PM</p></li>
+            </ul>
+
+            <ul class="flex justify-between items-center">
+              <li><p>Saturday</p></li>
+              <li><p>10:00 AM - 2:00 PM</p></li>
+            </ul>
+
+            <ul class="flex justify-between items-center">
+              <li><p>Sunday</p></li>
+              <li><p>Closed</p></li>
+            </ul>
+          </div>
+          <form class="bg-gray-50 rounded-xl p-8 h-fit md:w-1/2">
+            <div>
+              <label for="">Full Name</label>
+              <input type="text" />
+            </div>
+            <div>
+              <label for="">Email</label>
+              <input type="text" />
+            </div>
+            <div>
+              <label for="">Message</label>
+              <textarea rows="4"></textarea>
+            </div>
+            <button class="btn btn--blue w-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/min/tiny-slider.js"></script>
+    <script src="../js/slider.js"></script>
+    <script src="../js/tabs.js"></script>
+    <script src="../js/toggle-menu.js"></script>
+  </body>
+</html>
